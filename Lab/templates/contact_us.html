@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Me</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 2em;
+      background-color: #f2f2f2;
+    }
+
+    form {
+      background-color: #fff;
+      padding: 1.5em;
+      max-width: 500px;
+      margin: auto;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    label, textarea {
+      display: block;
+      width: 100%;
+      margin-bottom: 1em;
+    }
+
+    textarea {
+      height: 150px;
+      resize: vertical;
+      padding: 0.5em;
+      font-size: 1em;
+    }
+
+    button {
+      padding: 0.6em 1.2em;
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    .error {
+      color: red;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <form method="POST" action="/submit_comment">
+    <label for="comment">Your Comment:</label>
+    <textarea id="comment" name="comment" required minlength="10" maxlength="1000" placeholder="Enter your comment here..."></textarea>
+    <button type="submit">Send</button>
+  </form>
+
+</body>
+</html>

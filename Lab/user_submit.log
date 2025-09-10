@@ -1,0 +1,113 @@
+2025-07-23 18:15:42,147 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-07-23 18:15:42,147 - [33mPress CTRL+C to quit[0m
+2025-07-23 18:15:42,147 -  * Restarting with stat
+2025-07-23 18:15:42,243 -  * Debugger is active!
+2025-07-23 18:15:42,249 -  * Debugger PIN: 235-399-933
+2025-07-23 18:32:38,650 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-07-23 18:32:38,650 - [33mPress CTRL+C to quit[0m
+2025-07-23 18:32:38,650 -  * Restarting with stat
+2025-07-23 18:32:38,746 -  * Debugger is active!
+2025-07-23 18:32:38,753 -  * Debugger PIN: 235-399-933
+2025-07-23 18:32:44,259 - 127.0.0.1 - - [23/Jul/2025 18:32:44] "GET / HTTP/1.1" 200 -
+2025-07-23 18:32:44,291 - 127.0.0.1 - - [23/Jul/2025 18:32:44] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-07-23 18:32:52,024 - 127.0.0.1 - - [23/Jul/2025 18:32:52] "POST /submit_comment HTTP/1.1" 200 -
+2025-07-23 18:33:01,955 -  * Detected change in '/Users/christiandecoske/Desktop/Website/DataBase.py', reloading
+2025-07-23 18:33:01,999 -  * Restarting with stat
+2025-07-23 18:33:02,166 -  * Debugger is active!
+2025-07-23 18:33:02,172 -  * Debugger PIN: 235-399-933
+2025-07-23 18:33:48,599 -  * Detected change in '/Users/christiandecoske/Desktop/Website/DataBase.py', reloading
+2025-07-23 18:33:48,642 -  * Restarting with stat
+2025-07-23 18:33:48,803 -  * Debugger is active!
+2025-07-23 18:33:48,809 -  * Debugger PIN: 235-399-933
+2025-07-23 18:34:09,989 - 127.0.0.1 - - [23/Jul/2025 18:34:09] "POST /submit_comment HTTP/1.1" 200 -
+2025-07-23 20:25:30,519 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-07-23 20:25:30,519 - [33mPress CTRL+C to quit[0m
+2025-07-23 20:25:30,519 -  * Restarting with stat
+2025-07-23 20:25:30,614 -  * Debugger is active!
+2025-07-23 20:25:30,620 -  * Debugger PIN: 235-399-933
+2025-07-23 20:26:39,849 - 127.0.0.1 - - [23/Jul/2025 20:26:39] "GET / HTTP/1.1" 200 -
+2025-07-23 20:32:33,054 - 127.0.0.1 - - [23/Jul/2025 20:32:33] "GET / HTTP/1.1" 200 -
+2025-07-23 20:33:50,493 - 127.0.0.1 - - [23/Jul/2025 20:33:50] "GET / HTTP/1.1" 200 -
+2025-07-23 20:36:55,925 -  * Detected change in '/Users/christiandecoske/Desktop/Website/user_main.py', reloading
+2025-07-23 20:36:55,977 -  * Restarting with stat
+2025-07-23 20:36:56,104 -  * Debugger is active!
+2025-07-23 20:36:56,109 -  * Debugger PIN: 235-399-933
+2025-07-23 20:37:19,318 -  * Detected change in '/Users/christiandecoske/Desktop/Website/user_main.py', reloading
+2025-07-23 20:37:19,367 -  * Restarting with stat
+2025-07-23 20:37:19,490 -  * Debugger is active!
+2025-07-23 20:37:19,496 -  * Debugger PIN: 235-399-933
+2025-07-23 20:37:35,951 - 127.0.0.1 - - [23/Jul/2025 20:37:35] "GET / HTTP/1.1" 200 -
+2025-07-23 21:00:14,691 -  * Detected change in '/Users/christiandecoske/Desktop/Website/DataBase.py', reloading
+2025-07-23 21:00:14,734 -  * Restarting with stat
+2025-07-23 21:00:14,850 -  * Debugger is active!
+2025-07-23 21:00:14,855 -  * Debugger PIN: 235-399-933
+2025-07-25 18:17:54,531 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-07-25 18:17:54,531 - [33mPress CTRL+C to quit[0m
+2025-07-25 18:17:54,531 -  * Restarting with stat
+2025-07-25 18:17:54,629 -  * Debugger is active!
+2025-07-25 18:17:54,636 -  * Debugger PIN: 235-399-933
+2025-07-26 20:30:02,785 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-07-26 20:30:02,785 - [33mPress CTRL+C to quit[0m
+2025-07-26 20:30:02,785 -  * Restarting with stat
+2025-07-26 20:30:02,878 -  * Debugger is active!
+2025-07-26 20:30:02,884 -  * Debugger PIN: 235-399-933
+2025-07-26 20:31:04,150 - 127.0.0.1 - - [26/Jul/2025 20:31:04] "GET / HTTP/1.1" 200 -
+2025-07-26 20:36:58,525 - 127.0.0.1 - - [26/Jul/2025 20:36:58] "GET / HTTP/1.1" 200 -
+2025-07-26 20:36:58,969 - 127.0.0.1 - - [26/Jul/2025 20:36:58] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-07-27 00:23:26,102 - 127.0.0.1 - - [27/Jul/2025 00:23:26] "GET / HTTP/1.1" 200 -
+2025-07-27 00:23:26,107 - 127.0.0.1 - - [27/Jul/2025 00:23:26] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-07-27 00:28:13,031 - 127.0.0.1 - - [27/Jul/2025 00:28:13] "POST /submit_comment HTTP/1.1" 200 -
+2025-07-27 00:31:22,376 - 127.0.0.1 - - [27/Jul/2025 00:31:22] "POST /submit_comment HTTP/1.1" 200 -
+2025-07-27 09:38:05,135 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-07-27 09:38:05,136 - [33mPress CTRL+C to quit[0m
+2025-07-27 09:38:05,136 -  * Restarting with stat
+2025-07-27 09:38:05,230 -  * Debugger is active!
+2025-07-27 09:38:05,235 -  * Debugger PIN: 235-399-933
+2025-07-27 09:39:12,792 - 127.0.0.1 - - [27/Jul/2025 09:39:12] "GET / HTTP/1.1" 200 -
+2025-07-27 09:39:13,281 - 127.0.0.1 - - [27/Jul/2025 09:39:13] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-07-27 09:40:24,291 - 127.0.0.1 - - [27/Jul/2025 09:40:24] "POST /submit_comment HTTP/1.1" 200 -
+2025-07-27 13:48:59,639 - 127.0.0.1 - - [27/Jul/2025 13:48:59] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-07-27 13:49:36,243 - 127.0.0.1 - - [27/Jul/2025 13:49:36] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-07-27 13:50:40,992 - 127.0.0.1 - - [27/Jul/2025 13:50:40] "POST /submit_comment HTTP/1.1" 200 -
+2025-07-27 13:50:41,977 - 127.0.0.1 - - [27/Jul/2025 13:50:41] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-07-27 13:50:43,367 - 127.0.0.1 - - [27/Jul/2025 13:50:43] "POST /submit_comment HTTP/1.1" 200 -
+2025-07-27 13:50:46,135 - 127.0.0.1 - - [27/Jul/2025 13:50:46] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-07-27 13:50:46,187 - 127.0.0.1 - - [27/Jul/2025 13:50:46] "POST /submit_comment HTTP/1.1" 200 -
+2025-07-27 13:50:48,610 - 127.0.0.1 - - [27/Jul/2025 13:50:48] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-07-31 18:50:53,306 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-07-31 18:50:53,306 - [33mPress CTRL+C to quit[0m
+2025-07-31 18:50:53,306 -  * Restarting with stat
+2025-07-31 18:50:53,401 -  * Debugger is active!
+2025-07-31 18:50:53,407 -  * Debugger PIN: 235-399-933
+2025-07-31 18:53:15,321 - 127.0.0.1 - - [31/Jul/2025 18:53:15] "GET / HTTP/1.1" 200 -
+2025-07-31 18:53:15,804 - 127.0.0.1 - - [31/Jul/2025 18:53:15] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-07-31 19:03:38,857 - 127.0.0.1 - - [31/Jul/2025 19:03:38] "POST /submit_comment HTTP/1.1" 200 -
+2025-07-31 19:27:37,576 - 127.0.0.1 - - [31/Jul/2025 19:27:37] "POST /submit_comment HTTP/1.1" 200 -
+2025-08-10 10:45:53,205 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-10 10:45:53,205 - [33mPress CTRL+C to quit[0m
+2025-08-10 10:45:53,205 -  * Restarting with stat
+2025-08-10 10:45:53,300 -  * Debugger is active!
+2025-08-10 10:45:53,308 -  * Debugger PIN: 235-399-933
+2025-08-10 10:47:27,799 - 127.0.0.1 - - [10/Aug/2025 10:47:27] "GET / HTTP/1.1" 200 -
+2025-08-10 10:47:27,822 - 127.0.0.1 - - [10/Aug/2025 10:47:27] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-10 10:48:12,117 - 127.0.0.1 - - [10/Aug/2025 10:48:12] "POST /submit_comment HTTP/1.1" 200 -
+2025-08-15 17:52:34,989 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-15 17:52:34,990 - [33mPress CTRL+C to quit[0m
+2025-08-15 17:52:34,990 -  * Restarting with stat
+2025-08-15 17:52:35,086 -  * Debugger is active!
+2025-08-15 17:52:35,092 -  * Debugger PIN: 235-399-933
+2025-08-25 18:20:39,609 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-25 18:20:39,609 - [33mPress CTRL+C to quit[0m
+2025-08-25 18:20:39,609 -  * Restarting with stat
+2025-08-25 18:20:39,704 -  * Debugger is active!
+2025-08-25 18:20:39,710 -  * Debugger PIN: 235-399-933
